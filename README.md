@@ -16,6 +16,7 @@
   - Tương tác với NPC/Nhân vật khác từ xa.
   - Khung nhập liệu native hệ thống.
   - Preview nhân vật trong rương đồ.
+  - Cải tiến hiển thị rương đồ.
   - Lớp phủ Overlay.
   - Giao diện UGUI.
   - Hiệu ứng thời tiết, mùa.
@@ -39,6 +40,8 @@
   - Auto đổi đồ.
   - Auto tài xỉu.
   - Auto nâng cấp.
+  - Auto ai cập.
+  - Auto phù thủy.
   - Preview vật phẩm.
   - Hiển thị thông tin nhân vật và map.
   - Chỉnh tốc độ game.
