@@ -6,14 +6,12 @@
 # Điều chỉnh so với bản gốc:
   - Tối ưu hoá tỉ lệ màn hình.
   - Cho phép tỉ lệ màn hình dọc.
-  - Cho phép điều chỉnh FPS
+  - Cho phép điều chỉnh FPS.
   - Mở khoá cửa sổ nổi.
-  - Cho phép thay đổi kích thước cửa sổ.
-  - Cho phép online 2 tài khoản cùng lúc.
+  - Cho phép thay đổi kích thước cửa sổ ứng dụng.
   - Xoá cản trở địa hình.
   - Bổ xung hành động, biểu cảm của game.
-  - Thêm nút đóng thông báo xin chờ.
-  - Tương tác với NPC/Nhân vật khác từ xa.
+  - Thêm nút đóng thông báo.
   - Khung nhập liệu native hệ thống.
   - Preview nhân vật trong rương đồ.
   - Cải tiến hiển thị rương đồ.
