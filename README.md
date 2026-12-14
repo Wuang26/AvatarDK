@@ -1,4 +1,5 @@
 # AvatarDK - 2X
+# Mod by Kousei
 <p align="center">
   <img src="https://raw.githubusercontent.com/Wuang26/AvatarDK/main/IMAGE/Avatar.jpg" alt="AvatarDK Image" width="400">
 </p>
